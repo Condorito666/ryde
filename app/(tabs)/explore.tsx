@@ -23,6 +23,7 @@ export default function TabTwoScreen() {
       }>
       <ThemedView style={styles.titleContainer}>
         <ThemedText
+          className="text-2xl text-blue-500"
           type="title"
           style={{
             fontFamily: Fonts.rounded,
